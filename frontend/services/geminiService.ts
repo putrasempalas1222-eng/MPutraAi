@@ -8,6 +8,8 @@ class GeminiService {
 
   constructor() {
     // Initialize the SDK. It expects process.env.API_KEY to be available.
+    // As per strict system instructions, the API key MUST be obtained exclusively from process.env.API_KEY.
+    // The vertexai option MUST be set to true.
     this.ai = new GoogleGenAI({ apiKey: process.env.API_KEY, vertexai: true });
   }
 
